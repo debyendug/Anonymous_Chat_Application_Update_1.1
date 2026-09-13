@@ -34,7 +34,8 @@ interface ChatMessage {
 export class Home {
   constructor(private router: Router) { }
   private readonly apiUrl1 =
-    'https://debyendu97.bsite.net/api/ChatRoomAPI/GetDetailsChatRoom';
+      // 'https://debyendu97.bsite.net/api/ChatRoomAPI/GetDetailsChatRoom';
+    'http://anonchatroomsite.runasp.net/api/ChatRoomAPI/GetDetailsChatRoom';
 
   name: any;
   phoneNumber: any;
