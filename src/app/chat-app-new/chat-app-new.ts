@@ -1096,10 +1096,8 @@ export class ChatAppNew implements OnInit, OnDestroy {
 
     this.typingUsers.clear();
 
-
-    this.router.navigate([
-      '/home'
-    ]);
+   // Go to the main login page
+    this.router.navigate(['/'], { replaceUrl: true });
   }
 
 
